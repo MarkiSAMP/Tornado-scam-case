@@ -192,3 +192,4 @@ We are actively monitoring your address for your involvement in financial scams 
 | Вход с HTX 35, 33.68 ETH на раздатчика | 0xbb79ec2614d59476d24650552157c4f48c65e3a864675aac3004ac587768a93d |
 | Сбор депозита HTX 0xCf4F (2805.43 ETH, 07.06) | 0x12208b20139ecdc91c0956d8d5f9e7531eccd4d1ea23ac9ea1cfa9030da510a1 |
 | Сбор депозита KuCoin 0xA148 (70 ETH) | 0xe07b48832e8c02a81c100ffa2f594f7f9434478affc83017df9a9715a52a3a73 |
+Автор райтапа: @madebyevil
